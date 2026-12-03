@@ -1,0 +1,14 @@
+# McAleer Jackson
+
+> McAleer Jackson is a firm of Chartered Accountants, Chartered Tax Advisers and Registered Auditors with offices in Omagh, Belfast and Strabane.
+
+## Pages
+
+- [Home](home.html): Overview of services, sectors, client support, resources and careers.
+
+## Contact
+
+- Telephone: +44 (0)28 8225 0253
+- Omagh: Church House, 24 Dublin Road, Omagh, Co Tyrone, BT78 1HE
+- Belfast: Arthur House, 41 Arthur Street, Belfast, Co Antrim, BT1 4GB
+- Strabane: 7 Butcher Street, Strabane, Co Tyrone, BT82 8BJ

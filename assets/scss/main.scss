@@ -1,0 +1,35 @@
+// Bootstrap 5 source is imported selectively. Interactive Bootstrap components
+// are omitted because the design uses its own navigation, selectors and Swiper.
+@import "bootstrap/scss/functions";
+$primary: #00205b;
+$body-color: #0a1734;
+$body-bg: #fff;
+$font-family-sans-serif: "urbane", Arial, sans-serif;
+$container-max-widths: (sm: 540px, md: 720px, lg: 960px, xl: 1140px, xxl: 1280px);
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/type";
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/grid";
+@import "bootstrap/scss/transitions";
+@import "bootstrap/scss/modal";
+@import "bootstrap/scss/helpers/stretched-link";
+
+$blue: #00205b;
+$ink: #0a1734;
+$gold: #9b6c09;
+$light-gold: #e5b041;
+$cream: #f5f2eb;
+$muted: #98a8c3;
+$gradient: linear-gradient(137deg, #00205b 20%, #2d3c8e 100%);
+
+@import "base";
+@import "header";
+@import "hero";
+@import "sections";
+@import "footer";
+@import "index";

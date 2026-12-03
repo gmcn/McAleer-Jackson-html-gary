@@ -1,0 +1,21 @@
+.hero { position: relative; overflow: hidden; min-height: 700px;
+  &__inner { position: relative; min-height: 700px; }
+  &__copy { position: relative; z-index: 2; width: 560px; padding-top: 152px; h1 { font-size: 54px; font-weight: 500; line-height: 1.2; margin-bottom: 16px; } p { font-size: 18px; line-height: 1.6; margin-bottom: 32px; } }
+  &__visual { position: absolute; width: 781px; height: 738px; right: calc(-20px - max(0px, (100vw - 1280px) / 2)); top: -38px; overflow: hidden;
+    > img { position: absolute; top: 36px; left: -13px; width: 856px; height: 703px; max-width: none; object-fit: cover; object-position: center; mask-image: url('/assets/images/ca7b7.svg'); mask-repeat: no-repeat; mask-position: 35px -422px; mask-size: 1660px 1660px; }
+  }
+  &__rating { position: absolute; bottom: 45px; right: 44px; display: flex; align-items: center; gap: 16px; padding: 9px 10px 9px 25px; border-radius: 60px; background: #fff; box-shadow: 2px 2px 20px rgba(0,0,0,.24); > div { display: flex; flex-direction: column; gap: 4px; } .stars { font-size: 24px; letter-spacing: 1px; } small { white-space: nowrap; font-size: 12px; font-weight: 500; } img { width: 62px; height: 62px; object-fit: cover; border-radius: 50%; } }
+  &__stats { position: absolute; z-index: 2; left: 0; bottom: 56px; display: flex; gap: 28px; margin: 0; > div { padding-right: 28px; border-right: 1px solid #c8d0de; &:last-child { border: 0; } } dt { font-size: 15px; font-weight: 300; } dd { margin: 7px 0 0; color: $blue; font-size: 23px; font-weight: 500; line-height: 1.2; } }
+}
+.support-widget { position: relative; overflow: hidden; padding: 100px 0; color: #fff; text-align: center; background: linear-gradient(162deg, #00205b 7%, #233490 97%);
+  &::before, &::after { content: ""; position: absolute; width: 680px; height: 680px; border: 1px solid rgba(255,255,255,.13); border-radius: 50%; pointer-events: none; } &::before { right: -410px; top: -520px; } &::after { left: -410px; bottom: -540px; }
+  h2 { color: #fff; margin-bottom: 16px; em { color: $light-gold; } } p { margin-bottom: 30px; font-size: 16px; }
+  &__form { display: flex; align-items: center; justify-content: center; gap: 20px; label { width: 133px; font-size: 18px; font-weight: 500; } select { width: min(620px, 55vw); height: 54px; padding: 0 44px 0 20px; border: 0; border-radius: 4px; appearance: none; background: #fff url('/assets/images/f29b5.svg') right 18px center / 22px no-repeat; color: $ink; font-size: 17px; font-weight: 500; cursor: pointer; } }
+}
+@include media-breakpoint-down(lg) {
+  .hero { min-height: 620px; &__inner { min-height: 620px; } &__copy { width: 50%; padding-top: 110px; h1 { font-size: 42px; } } &__visual { width: 56%; right: -20px; height: 620px; top: 0; } &__stats { bottom: 35px; dd { font-size: 18px; } } }
+}
+@include media-breakpoint-down(md) {
+  .hero { min-height: 0; &__inner { display: flex; flex-direction: column; min-height: 0; padding-inline: 24px; } &__copy { width: 100%; padding: 42px 0 28px; h1 { max-width: 300px; font-size: 32px; } p { font-size: 14px; margin-bottom: 24px; } } &__visual { position: relative; order: 2; width: calc(100% + 48px); height: 270px; top: auto; right: auto; margin: 0 -24px; > img { position: static; width: 100%; height: 100%; max-width: 100%; object-position: center; mask-image: none; } } &__rating { bottom: 16px; right: 16px; padding: 6px 8px 6px 14px; gap: 6px; .stars { font-size: 14px; } small { font-size: 7px; } img { width: 38px; height: 38px; } } &__stats { position: relative; order: 3; left: auto; bottom: auto; display: grid; grid-template-columns: repeat(3,1fr); width: 100%; gap: 10px; padding: 24px 0; > div { padding-right: 6px; } dt { font-size: 11px; } dd { font-size: 15px; } } }
+  .support-widget { padding: 60px 24px; h2 { max-width: 320px; margin-inline: auto; } p { font-size: 14px; } &__form { flex-direction: column; align-items: stretch; gap: 12px; label { width: auto; text-align: left; font-size: 14px; } select { width: 100%; font-size: 14px; height: 50px; } .button { align-self: flex-start; } } }
+}

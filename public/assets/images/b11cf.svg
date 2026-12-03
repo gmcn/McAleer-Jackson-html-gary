@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="140" height="33" viewBox="0 0 140 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Pagination">
+<rect id="Active Indicator" x="24" y="12" width="54" height="9" rx="4.5" fill="url(#paint0_linear_0_609)"/>
+<circle id="Ellipse 8" opacity="0.15" cx="92.5" cy="16.5" r="4.5" fill="#00205B"/>
+<circle id="Ellipse 9" opacity="0.15" cx="111.5" cy="16.5" r="4.5" fill="#00205B"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_609" x1="28.1992" y1="12.5954" x2="30.9958" y2="27.5816" gradientUnits="userSpaceOnUse">
+<stop offset="0.269231" stop-color="#00205B"/>
+<stop offset="0.913462" stop-color="#2D3C8E"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,15 @@
+.site-footer { padding-top: 80px; background: $blue; color: #fff;
+  a:hover { color: #fff; }
+  a:not(.button):not(.social-links a) { @include animated-underline; width: fit-content; }
+  &__brand { display: flex; align-items: center; justify-content: space-between; margin-bottom: 52px; img { width: 284px; height: 64px; object-fit: contain; } .button { min-height: 44px; font-size: 15px; } }
+  &__links { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 80px; padding-bottom: 52px; border-bottom: 1px solid rgba(255,255,255,.35); > div { display: flex; flex-direction: column; gap: 12px; } p { font-size: 14px; line-height: 1.6; margin: 0 0 15px; } h3 { color: #fff; font-size: 15px; font-weight: 600; margin: 0 0 4px; } a { font-size: 15px; line-height: 1.3; } .social-links { display: flex; gap: 12px; margin-top: 18px; } }
+  &__offices { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 65px; padding: 52px 0 80px; address { display: flex; flex-direction: column; gap: 8px; margin: 0; font-size: 14px; font-style: normal; line-height: 1.6; strong { font-size: 15px; font-weight: 600; } } }
+  &__badges { display: flex; flex-direction: column; gap: 18px; align-items: center; img { object-fit: contain; } }
+  &__legal { padding: 30px 0; background: rgba(0,0,0,.23); .container-xxl { display: flex; align-items: center; gap: 44px; } span, a { font-size: 13px; } }
+}
+@include media-breakpoint-down(lg) {
+  .site-footer { &__links { gap: 25px; } &__offices { gap: 20px; } }
+}
+@include media-breakpoint-down(md) {
+  .site-footer { padding-top: 64px; text-align: center; &__brand { flex-direction: column; gap: 28px; margin-bottom: 42px; img { width: 210px; height: auto; } } &__links { grid-template-columns: 1fr; gap: 38px; > div { align-items: center; } p, a { font-size: 14px; } .social-links { justify-content: center; } } &__offices { grid-template-columns: 1fr; gap: 32px; padding: 44px 0 60px; address { align-items: center; } } &__legal { .container-xxl { flex-wrap: wrap; justify-content: center; gap: 12px 20px; } span { width: 100%; } } }
+}

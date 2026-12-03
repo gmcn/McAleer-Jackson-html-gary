@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1112" height="1117" viewBox="0 0 1112 1117" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="About Image Mask">
+<mask id="mask0_0_370" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1112" height="1117">
+<ellipse id="Ellipse 2" cx="556" cy="558.5" rx="556" ry="558.5" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_0_370)">
+<rect id="surface-ddcLX7Iis44-unsplash 1" x="376" y="511" width="360" height="675" fill="url(#paint0_linear_0_370)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_370" x1="403.995" y1="555.654" x2="855.555" y2="770.741" gradientUnits="userSpaceOnUse">
+<stop offset="0.269231" stop-color="#00205B"/>
+<stop offset="0.913462" stop-color="#2D3C8E"/>
+</linearGradient>
+</defs>
+</svg>
